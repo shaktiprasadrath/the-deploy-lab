@@ -1,0 +1,24 @@
+# The Deploy Lab
+
+Free extras for the reels and videos of **The Deploy Lab** ([YouTube](https://www.youtube.com/@TheDeployLab) · [Instagram](https://www.instagram.com/thedeploylab/)): DevOps and system design, one idea at a time.
+
+Commented a keyword under a reel? Find it below.
+
+## Keyword lists (`free/<keyword>/`)
+
+| Keyword | What you get | Reel |
+|---|---|---|
+| [LEVELS](free/levels/) | 7 levels of Kubernetes: what each fixes, what breaks next, a command to try | 7 levels of Kubernetes |
+
+## How this repo is organised
+
+```
+free/<keyword>/README.md      one folder per keyword from a reel's "comment WORD" ending
+series/<series-name>/         extras for a long-form series (code, checklists), one folder per episode
+templates/                    the shape every new page follows
+```
+
+- Folder names are the keyword in lowercase, nothing else.
+- Every new keyword adds one row to the table above.
+
+Maintained by the channel owner. Pull requests are not merged; open an issue to report a mistake.
