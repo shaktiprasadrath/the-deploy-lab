@@ -9,6 +9,7 @@ Commented a keyword under a reel? Find it below.
 | Keyword | What you get | Reel |
 |---|---|---|
 | [LEVELS](free/levels/) | 7 levels of Kubernetes: what each fixes, what breaks next, a command to try | 7 levels of Kubernetes |
+| [DATABASE](free/database/) | 6 levels of databases: what each fixes, what breaks next, what to try | 6 levels of databases |
 
 ## How this repo is organised
 
