@@ -10,6 +10,7 @@ Commented a keyword under a reel? Find it below.
 |---|---|---|
 | [LEVELS](free/levels/) | 7 levels of Kubernetes: what each fixes, what breaks next, a command to try | 7 levels of Kubernetes |
 | [DATABASE](free/database/) | 6 levels of databases: what each fixes, what breaks next, what to try | 6 levels of databases |
+| [CLAUDE](free/claude/) | 7 Claude Code commands most people never type, with when to use each | 7 Claude Code commands |
 
 ## How this repo is organised
 
