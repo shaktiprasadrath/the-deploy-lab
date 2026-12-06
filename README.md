@@ -11,6 +11,8 @@ Commented a keyword under a reel? Find it below.
 | [LEVELS](free/levels/) | 7 levels of Kubernetes: what each fixes, what breaks next, a command to try | 7 levels of Kubernetes |
 | [DATABASE](free/database/) | 6 levels of databases: what each fixes, what breaks next, what to try | 6 levels of databases |
 | [CLAUDE](free/claude/) | 7 Claude Code commands most people never type, with when to use each | 7 Claude Code commands |
+| [AWS](free/aws/) | The new AWS Free plan: 6 things to know before you sign up | 6 things about the AWS free plan |
+| [TOOLS](free/tools/) | 4 free, open-source AI tools for DevOps, with install commands | 4 free AI tools for DevOps |
 
 ## How this repo is organised
 
