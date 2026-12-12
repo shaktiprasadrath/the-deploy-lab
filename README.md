@@ -13,6 +13,9 @@ Commented a keyword under a reel? Find it below.
 | [CLAUDE](free/claude/) | 7 Claude Code commands most people never type, with when to use each | 7 Claude Code commands |
 | [AWS](free/aws/) | The new AWS Free plan: 6 things to know before you sign up | 6 things about the AWS free plan |
 | [TOOLS](free/tools/) | 4 free, open-source AI tools for DevOps, with install commands | 4 free AI tools for DevOps |
+| [DOCKER](free/docker/) | 10 Docker commands most people never use, with an example for each | 10 Docker commands |
+| [CACHE](free/cache/) | 6 levels of caching: what each fixes, what breaks next, what to try | 6 levels of caching |
+| [AIOPS](free/aiops/) | 6 levels of AI in DevOps, with what to try at each level | 6 levels of AI in DevOps |
 
 ## How this repo is organised
 
