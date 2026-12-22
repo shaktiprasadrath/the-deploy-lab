@@ -1,6 +1,6 @@
 # The Deploy Lab
 
-Free extras for the reels and videos of **The Deploy Lab** ([YouTube](https://www.youtube.com/@TheDeployLab) · [Instagram](https://www.instagram.com/thedeploylab/)): DevOps and system design, one idea at a time.
+Free extras for the reels and videos of **The Deploy Lab** ([YouTube](https://www.youtube.com/@TheDeployLab) · [Instagram](https://www.instagram.com/thedeployailab/)): DevOps and system design, one idea at a time.
 
 Commented a keyword under a reel? Find it below.
 
@@ -16,6 +16,9 @@ Commented a keyword under a reel? Find it below.
 | [DOCKER](free/docker/) | 10 Docker commands most people never use, with an example for each | 10 Docker commands |
 | [CACHE](free/cache/) | 6 levels of caching: what each fixes, what breaks next, what to try | 6 levels of caching |
 | [AIOPS](free/aiops/) | 6 levels of AI in DevOps, with what to try at each level | 6 levels of AI in DevOps |
+| [GCP](free/gcp/) | 7 free Google Cloud tools, with the exact free limits | 7 free Google Cloud tools |
+| [PIPELINE](free/pipeline/) | 6 levels of CI/CD: what each fixes, what breaks next, what to try | 6 levels of CI/CD |
+| [LOCALAI](free/localai/) | 4 free ways to run an AI model on your laptop | 4 free ways to run AI locally |
 
 ## How this repo is organised
 

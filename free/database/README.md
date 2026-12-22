@@ -26,4 +26,4 @@ From The Deploy Lab reel "6 levels of databases: one SQLite file to planet scale
 - PostgreSQL indexes: https://www.postgresql.org/docs/current/indexes.html
 - PostgreSQL replication: https://www.postgresql.org/docs/current/high-availability.html
 
-Follow @thedeploylab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.
+Follow @thedeployailab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.

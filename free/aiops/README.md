@@ -21,4 +21,4 @@ The AI suggests, a human decides. Give it read access first, write access only t
 - HolmesGPT: https://github.com/robusta-dev/holmesgpt
 - Aider: https://github.com/Aider-AI/aider
 
-Follow @thedeploylab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.
+Follow @thedeployailab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.

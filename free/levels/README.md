@@ -28,4 +28,4 @@ From The Deploy Lab reel "7 levels of Kubernetes". Free. Each level fixes what b
 - Horizontal Pod Autoscaling: https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/
 - Argo CD getting started: https://argo-cd.readthedocs.io/en/stable/getting_started/
 
-Follow @thedeploylab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.
+Follow @thedeployailab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.

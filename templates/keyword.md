@@ -10,4 +10,4 @@ From The Deploy Lab reel "<Reel title>" (<date posted>). Free.
 
 - 
 
-Follow @thedeploylab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.
+Follow @thedeployailab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.

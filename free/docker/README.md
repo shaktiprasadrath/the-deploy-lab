@@ -21,4 +21,4 @@ From The Deploy Lab reel "10 Docker commands most people never use". Free. Every
 - docker init: https://docs.docker.com/reference/cli/docker/init/
 - Compose watch: https://docs.docker.com/compose/how-tos/file-watch/
 
-Follow @thedeploylab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.
+Follow @thedeployailab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.

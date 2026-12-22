@@ -18,4 +18,4 @@ From The Deploy Lab reel. Source: https://aws.amazon.com/free/ and the AWS Free 
 - Decide: upgrade to a Paid plan, or let it close.
 - Set an AWS Budgets alert as soon as you upgrade.
 
-Follow @thedeploylab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.
+Follow @thedeployailab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.

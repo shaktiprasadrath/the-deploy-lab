@@ -26,4 +26,4 @@ From The Deploy Lab reel "6 levels of caching: from no cache to the edge". Free.
 - Redis EXPIRE: https://redis.io/docs/latest/commands/expire/
 - NGINX proxy_cache: https://nginx.org/en/docs/http/ngx_http_proxy_module.html#proxy_cache
 
-Follow @thedeploylab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.
+Follow @thedeployailab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.

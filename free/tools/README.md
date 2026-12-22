@@ -18,4 +18,4 @@ From The Deploy Lab reel. Each from its official GitHub README, read 5 Dec 2026.
 
 Why not Gemini CLI? Its own README (5 Dec 2026) says free individual access moved to another product, so it is not on this list.
 
-Follow @thedeploylab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.
+Follow @thedeployailab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.

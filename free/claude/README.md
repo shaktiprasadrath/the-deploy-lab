@@ -21,4 +21,4 @@ From The Deploy Lab reel "7 Claude Code commands". Free. Type them at the Claude
 
 - Commands reference: https://code.claude.com/docs/en/commands
 
-Follow @thedeploylab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.
+Follow @thedeployailab on Instagram and The Deploy Lab on YouTube for one DevOps idea a day.
