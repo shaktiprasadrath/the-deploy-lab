@@ -19,6 +19,9 @@ Commented a keyword under a reel? Find it below.
 | [GCP](free/gcp/) | 7 free Google Cloud tools, with the exact free limits | 7 free Google Cloud tools |
 | [PIPELINE](free/pipeline/) | 6 levels of CI/CD: what each fixes, what breaks next, what to try | 6 levels of CI/CD |
 | [LOCALAI](free/localai/) | 4 free ways to run an AI model on your laptop | 4 free ways to run AI locally |
+| [GIT](free/git/) | 8 Git mistakes, the command that fixes each one, and when to be careful | 8 Git mistakes |
+| [PATCH](free/patch/) | 5 exploited security holes: who is affected, fixed versions, what to do if you cannot update | 5 exploited security holes |
+| [2027](free/2027/) | What the AI giants are planning for 2027, who feels it, and 5 growing skills | AI in 2027 |
 
 ## How this repo is organised
 
