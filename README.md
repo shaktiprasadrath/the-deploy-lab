@@ -22,6 +22,9 @@ Commented a keyword under a reel? Find it below.
 | [GIT](free/git/) | 8 Git mistakes, the command that fixes each one, and when to be careful | 8 Git mistakes |
 | [PATCH](free/patch/) | 5 exploited security holes: who is affected, fixed versions, what to do if you cannot update | 5 exploited security holes |
 | [2027](free/2027/) | What the AI giants are planning for 2027, who feels it, and 5 growing skills | AI in 2027 |
+| [TERRAFORM](free/terraform/) | 6 Terraform tricks, the two blocks to copy, and a safe test with no cloud account | 6 Terraform tricks |
+| [BACKUP](free/backup/) | 6 levels of backups: what each fixes, what breaks next, what to try | 6 levels of backups |
+| [DIAGRAM](free/diagram/) | The full prompt that makes Claude draw your Kubernetes app and mark its weak points | Claude drew my Kubernetes app |
 
 ## How this repo is organised
 
